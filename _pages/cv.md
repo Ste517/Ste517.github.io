@@ -13,7 +13,7 @@ nav_order: 2
 **Email:** [contact@stefanobrogi.it](mailto:contact@stefanobrogi.it)  
 **LinkedIn:** [linkedin.com/in/stefano-brogi-iinf](https://www.linkedin.com/in/stefano-brogi-iinf/)  
 **GitHub:** [github.com/Ste517](https://github.com/Ste517)  
-**Instagram** [instagram.com/stefanobrogi07](https://www.instagram.com/stefanobrogi07)
+**Instagram** [instagram.com/stefanobrogi07](https://www.instagram.com/stefanobrogi07)  
 **YouTube** [youtube.com/@ste517](https://www.youtube.com/@ste517)
 
 ---
@@ -47,6 +47,7 @@ nav_order: 2
 
 ### Strumenti di Sviluppo
 - VSCode
+- JetBrains IDEs
 - Command-line tools
 - Qt Creator
 - WSL (Windows Subsystem for Linux)
@@ -95,4 +96,4 @@ Progetto in corso per ricreare da zero funzionalità di librerie standard come `
 
 ---
 
-*Ultimo aggiornamento: Luglio 2026*
+*Ultimo aggiornamento: Dicembre 2026*
