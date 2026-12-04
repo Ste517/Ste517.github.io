@@ -8,16 +8,16 @@
     <link rel="icon" type="image/x-icon" href="/src/img/favicon.ico">
     <!-- Load external CSS styles -->
     <link rel="stylesheet" href="/src/css/styles.css">
-</head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-55LZQPQQGQ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-55LZQPQQGQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-  gtag('config', 'G-55LZQPQQGQ');
-</script>
+      gtag('config', 'G-55LZQPQQGQ');
+    </script>
+</head>
 <body>
     <header>
         <div class="topnav">
@@ -26,13 +26,19 @@
             {% for nav_page in sorted_pages %}
                 <a class="{% if page.url == nav_page.url %}active{% endif %}" href="{{ nav_page.url | relative_url }}">{{ nav_page.title }}</a>
             {% endfor %}
-            <label style="margin: 7px;" class="switch">
-                <input type="checkbox"></input>
-                <span id="slider" onclick="themeSwitch()" class="slider round"></span>
-            </label>
+            <button
+                type="button"
+                class="switch"
+                role="switch"
+                aria-checked="false"
+                aria-label="Tema chiaro"
+                onclick="themeSwitch()"
+            >
+                <span id="slider" class="slider round" aria-hidden="true"></span>
+            </button>
         </div>
     </header>
-    <main style="padding:16px; margin: 0 auto; display: block;" >
+    <main>
         {{ content }}
     </main>
     <footer>

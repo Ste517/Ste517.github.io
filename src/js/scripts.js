@@ -17,35 +17,39 @@ if (cookieAccepted == "true") {
     document.getElementsByClassName('cookieadvise').item(0).style.display = 'none';
 }
 
+var themeButton = document.querySelector(".switch");
+
 var cookieTheme = getCookie("theme");
 if (cookieTheme == "dark") {
     r.style.setProperty('--theme', 'dark');
     darkTheme();
-    document.getElementsByClassName("switch").item(0).children.item(0).checked = false;
+    if (themeButton) themeButton.setAttribute("aria-checked", "false");
 } else if (cookieTheme == "light") {
     r.style.setProperty('--theme', 'light');
     lightTheme();
-    document.getElementsByClassName("switch").item(0).children.item(0).checked = true;
+    if (themeButton) themeButton.setAttribute("aria-checked", "true");
 } else {
     darkTheme();
-    document.getElementsByClassName("switch").item(0).children.item(0).checked = false;
+    if (themeButton) themeButton.setAttribute("aria-checked", "false");
     setCookie("theme", "dark", 30);
 }
 
 function themeSwitch() {
     // get the current theme
-    var currentTheme = window.getComputedStyle(document.documentElement).getPropertyValue('--theme');
+    var currentTheme = window.getComputedStyle(document.documentElement).getPropertyValue('--theme').trim();
     // if the current theme is dark, switch to light
     if (currentTheme == 'dark') {
         r.style.setProperty('--theme', 'light');
         setCookie("theme", "light", 30);
         lightTheme();
+        if (themeButton) themeButton.setAttribute("aria-checked", "true");
     }
     // if the current theme is light, switch to dark
     else {
         r.style.setProperty('--theme', 'dark');
         setCookie("theme", "dark", 30);
         darkTheme();
+        if (themeButton) themeButton.setAttribute("aria-checked", "false");
     }
 
 }

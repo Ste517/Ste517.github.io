@@ -20,6 +20,9 @@
 
 body {
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   font-family: 'Montserrat', sans-serif;
   background-color: var(--2);
   color: var(--10);
@@ -119,13 +122,20 @@ body {
     display: inline-block;
     width: 60px;
     height: 34px;
+    margin: 7px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
 }
-  
-/* Hide default HTML checkbox */
-.switch input {
-    opacity: 0;
-    width: 0;
-    height: 0;
+
+.switch:focus-visible {
+    outline: none;
+}
+
+.switch:focus-visible .slider {
+    outline: 2px solid var(--10);
+    outline-offset: 2px;
 }
   
 /* The slider */
@@ -153,14 +163,21 @@ body {
     transition: .4s;
 }
   
-input:checked + .slider {
-    background-color: #ccc;
+.switch[aria-checked="true"] .slider {
+    background-color: var(--4);
 }
   
-input:checked + .slider:before {
+.switch[aria-checked="true"] .slider:before {
     -webkit-transform: translateX(26px);
     -ms-transform: translateX(26px);
     transform: translateX(26px);
+}
+
+.event-info {
+    color: var(--9); 
+    font-size: 0.9rem; 
+    margin-top: 0; 
+    margin-bottom: 0.8rem;
 }
   
 /* Rounded sliders */
@@ -182,7 +199,7 @@ a {
 }
 
 a:visited {
-    color: var(--8);
+    color: var(--9);
 }
 
 a.nosub {
@@ -246,19 +263,19 @@ table.rounded-table td{
 }
 
 main {
-    min-height: 100vh;
+    flex: 1;
+    width: 100%;
+    padding: 16px;
 }
 
 footer {
-    display: inline-block;
+    display: block;
     text-align: center;
     padding: 15px;
     font-size: 0.8em;
     color: var(--10);
     margin-top: 40px;
-    position: relative;
-    bottom: 0;
-    width: 100vw;
+    width: 100%;
 }
 
 footer a {
@@ -320,7 +337,7 @@ footer a:hover {
 }
 
 .featured-meta {
-    color: var(--8);
+    color: var(--9);
     font-size: 0.85rem;
     margin-bottom: 1rem;
     display: flex;
@@ -392,7 +409,7 @@ footer a:hover {
 
 .blog-month-title {
     font-size: 1.05rem;
-    color: var(--8);
+    color: var(--9);
     margin-top: 0.75rem;
     margin-bottom: 0.6rem;
     text-transform: capitalize;
@@ -420,7 +437,7 @@ footer a:hover {
 
 .blog-post-meta {
     font-size: 0.8rem;
-    color: var(--8);
+    color: var(--9);
     margin-bottom: 0.35rem;
 }
 
