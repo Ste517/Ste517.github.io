@@ -198,9 +198,11 @@ a {
     color: var(--10);
 }
 
+/*
 a:visited {
     color: var(--9);
 }
+*/
 
 a.nosub {
     text-decoration: none;
