@@ -19,16 +19,26 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Stefano Brogi
+tagline: Ingegneria Informatica
 description: >-
-  Portfolio personale di Stefano Brogi
+  Portfolio personale di Stefano Brogi, studente di Ingegneria Informatica presso l'Università di Pisa
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://stefanobrogi.it"
 github_username:  Ste517
+
+social:
+  name: Stefano Brogi
+  links:
+    - https://github.com/Ste517
+    - https://www.linkedin.com/in/stefano-brogi-iinf/
+    - https://instagram.com/stefanobrogi07
+    - https://youtube.com/@Ste517
 
 markdown: kramdown
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 collections:
   pages:
